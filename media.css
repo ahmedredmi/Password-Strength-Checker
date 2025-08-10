@@ -1,0 +1,52 @@
+@media (max-width: 480px) {
+  .container {
+    padding: 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  input, button {
+    font-size: 1rem;
+  }
+
+  .top-bar button {
+    font-size: 1.3rem;
+  }
+}@media (max-width: 500px) {
+  .container {
+    padding: 2rem;
+    min-height: 460px;        /* 👈 Height increased */
+    max-width: 290px;         /* 👈 Width reduced for narrow box */
+    margin: 0 auto;           /* 👈 Center the box horizontally */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* 👈 Center content vertically inside the box */
+  }
+
+  h1 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+
+  input, button {
+    font-size: 1rem;
+  }
+
+  .top-bar button {
+    font-size: 1.3rem;
+  }
+  input {
+  width: 90%;
+  padding: 0.9rem;
+  margin-top: 1rem;
+  border-radius: 0.7rem;
+  border: none;
+  font-size: 1rem;
+  background: #f9f9f9;
+  color: #111;
+  margin-right: 50px;
+}
+}
+

@@ -1,0 +1,126 @@
+:root {
+  --bg-light: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  --bg-dark: #1e1e2f;
+
+  --card-light: #ffffffcc;
+  --card-dark: #2b2c3f;
+
+  --primary: #6a11cb;
+  --primary-dark: #4aa8ff;
+
+  --success: #2ecc71;
+  --error: #e74c3c;
+
+  --text-light: #1c1c1c;
+  --text-dark: #f1f1f1;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg-light);
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s ease;
+  color: var(--text-light);
+}
+
+body.dark {
+  background-color: var(--bg-dark);
+  background-image: none;
+  color: var(--text-dark);
+}
+
+/* Top Bar */
+.top-bar {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  display: flex;
+  gap: 0.8rem;
+}
+
+.top-bar button {
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+  transition: transform 0.2s;
+}
+
+.top-bar button:hover {
+  transform: scale(1.2);
+}
+
+/* Container Card */
+.container {
+  background-color: var(--card-light);
+  padding: 2rem;
+  border-radius: 1.2rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+  backdrop-filter: blur(8px);
+  transition: background-color 0.3s ease;
+}
+
+body.dark .container {
+  background-color: var(--card-dark);
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 0.9rem;
+  margin-top: 1rem;
+  border-radius: 0.7rem;
+  border: none;
+  font-size: 1rem;
+  background: #f9f9f9;
+  color: #111;
+}
+
+body.dark input {
+  background: #3b3f5c;
+  color: #fff;
+}
+
+/* Buttons */
+button {
+  margin-top: 1rem;
+  background-color: var(--primary);
+  color: white;
+  padding: 0.9rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 0.6rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--primary-dark);
+}
+
+/* Result */
+.result {
+  margin-top: 1.2rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.result.success {
+  color: var(--success);
+}
+
+.result.error {
+  color: var(--error);
+}
+
+
